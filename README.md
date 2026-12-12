@@ -14,4 +14,9 @@ Then, you need to go to the files and find the programming language and version,
 
 Most codes however will not work on it's own without external C/C++ libraries.
 
-You can ask further questions for FAQ for this through my servers or ping me in Better C++ discord server
+## FAQ
+empty
+
+You can ask further questions for FAQ for this through my servers or ping me in Better C++ discord server or contacting me in stellagd_9 in discord or amiyiesamie@gmail.com.
+
+Created by Stella which is absolutely clueless on how to use GitHub.
