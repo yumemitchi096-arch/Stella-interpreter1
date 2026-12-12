@@ -5,7 +5,7 @@ These are interpreters/transpilers/compilers for my standards in my programming 
 ## How to find the version? 
 Due to the fact that making versions for this would make no sense. I thought of making the versions written in folders. You have to usually manuever through:
 
-<programming language>/<version>/<code>
+\<programming language>/\<version>/\<code>
 
 ## How to use it?
 
