@@ -962,6 +962,8 @@ int I_Totally_Do_Not_Know_How_To_Make_This_More_Readable() {
 
 //9 days into the making.
 
+//Story:I thought malbolge was easy as a malbolge programmer made by hand. So im making this and its too hard for me right now. But this is easiest part.
+
 //WIP
 
 //Emilia v14 alpha 0.0.1-release_3
